@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+.vscode/
+# raw recordings are big - upload the demo video to LinkedIn instead
+air_draw_*.mp4
